@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "bus-side-view",
+      "description": "Side view of a modern bus.",
+      "imageUrl": "https://images.unsplash.com/photo-1753169117355-664920778aea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxidXMlMjB0cmFuc3BvcnRhdGlvbnxlbnwwfHx8fDE3NjEyODM4Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bus transportation"
+    },
+    {
+      "id": "map-placeholder",
+      "description": "A placeholder image of a city map.",
+      "imageUrl": "https://images.unsplash.com/photo-1603466183710-70b84997a93f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaXR5JTIwbWFwfGVufDB8fHx8MTc2MTE3NDExMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city map"
+    },
+    {
+      "id": "avatar-placeholder",
+      "description": "A placeholder for a user avatar.",
+      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEyMjc5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "login-hero",
+      "description": "A bus driving on a highway at dusk.",
+      "imageUrl": "https://images.unsplash.com/photo-1623051784785-aeab53744cc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxidXMlMjBoaWdod2F5fGVufDB8fHx8MTc2MTI4MzgyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bus highway"
+    }
+  ]
 }
