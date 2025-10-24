@@ -1,4 +1,4 @@
-Perfect 👍 Here’s a **great, eye-catchy and professional README text** for your **Ebus Management Based Current Location System** — written in a clean, modern style that grabs attention while keeping it clear for GitHub or portfolio readers 👇
+
 
 ---
 
